@@ -1,0 +1,6 @@
+project_id = "foodiego"
+
+[auth]
+enabled = true
+site_url = "http://localhost:3000"
+additional_redirect_urls = ["http://localhost:3000/**"]
